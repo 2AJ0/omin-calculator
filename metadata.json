@@ -1,0 +1,7 @@
+{
+  "name": "Engineering Companion",
+  "description": "A comprehensive engineering workstation with specialized tools for Mechanical, Electrical, and Civil engineering, featuring AI-powered solvers and advanced mechanics.",
+  "requestFramePermissions": ["camera"],
+  "toolAction": "Updating app metadata",
+  "toolSummary": "Metadata update"
+}
